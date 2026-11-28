@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS AI Assistant",
+  "description": "Episode 4 of JARVIS AI Assistant featuring an AMOLED HUD Dashboard, Gemini 2.5 reasoning configuration, conversation folders/pinning/summarization, user-approved memory with duplicate/privacy guards, Task Manager, Time-Zone-Aware Reminders & Notifications, Controlled Automation, optional Web Search, SAF Document Assistant, and enhanced Voice AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JARVIS AI Assistant</string>
+    <string name="episode_badge">EPISODE 5 · v5.0</string>
+    <string name="jarvis_brand">J.A.R.V.I.S.</string>
+    <string name="jarvis_subtitle">Just A Rather Very Intelligent System</string>
+
+    <!-- Status indicators -->
+    <string name="status_ready">ONLINE</string>
+    <string name="status_no_key">KEY REQUIRED</string>
+    <string name="status_thinking">PROCESSING</string>
+    <string name="status_error">LINK FAULT</string>
+    <string name="status_disabled">STANDBY</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_empty_title">ARC CORE STANDBY</string>
+    <string name="chat_empty_subtitle">Neural text, voice, security, and automation link ready. Speak or enter a directive below to begin your session with JARVIS.</string>
+    <string name="chat_empty_no_key_subtitle">Configure your personal Gemini API key in Settings to activate the neural text &amp; voice link.</string>
+    <string name="chat_disabled_subtitle">AI Assistant is currently paused in AI Assistant Settings.</string>
+    <string name="chat_configure_key_cta">Configure API Key</string>
+    <string name="chat_input_placeholder">Enter command or ask JARVIS…</string>
+    <string name="chat_input_no_key_placeholder">Add Gemini API key in Settings to chat…</string>
+    <string name="chat_input_disabled_placeholder">AI Assistant is disabled in Settings…</string>
+    <string name="chat_thinking_label">JARVIS is synthesizing response…</string>
+    <string name="chat_user_label">YOU</string>
+    <string name="chat_assistant_label">JARVIS</string>
+    <string name="chat_retry">Retry</string>
+    <string name="chat_regenerate">Regenerate</string>
+    <string name="chat_stop">Stop</string>
+    <string name="chat_copy">Copy</string>
+    <string name="chat_speak">Read aloud</string>
+    <string name="chat_delete_message">Delete message</string>
+    <string name="chat_copied_toast">Copied to clipboard</string>
+    <string name="chat_clear_dialog_title">Clear Conversation?</string>
+    <string name="chat_clear_dialog_message">This clears messages in the current conversation and resets JARVIS context.</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+
+    <!-- Quick starter prompts -->
+    <string name="starter_1">Summarize your Episode 5 automation and security capabilities</string>
+    <string name="starter_2">Draft a prioritized daily focus plan</string>
+    <string name="starter_3">Explain how quantum computing works</string>
+
+    <!-- Voice Assistant Screen -->
+    <string name="voice_title">VOICE LINK</string>
+    <string name="voice_state_idle">IDLE · TAP MIC</string>
+    <string name="voice_state_listening">LISTENING</string>
+    <string name="voice_state_processing">PROCESSING SPEECH</string>
+    <string name="voice_state_thinking">GEMINI THINKING</string>
+    <string name="voice_state_speaking">SPEAKING</string>
+    <string name="voice_state_error">VOICE FAULT</string>
+    <string name="voice_return_to_chat">Text Chat</string>
+    <string name="voice_edit_transcript">Edit Speech</string>
+    <string name="voice_send_transcript">Send to Gemini</string>
+    <string name="voice_repeat_last">Repeat Last</string>
+    <string name="voice_mute">Mute Voice</string>
+    <string name="voice_unmute">Unmute Voice</string>
+    <string name="voice_stop_all">Stop</string>
+    <string name="voice_pause_tts">Pause</string>
+    <string name="voice_resume_tts">Resume</string>
+    <string name="voice_grant_mic_cta">Grant Microphone Permission</string>
+    <string name="voice_open_app_settings">Open App Settings</string>
+    <string name="voice_mic_explanation">Microphone access is used when you tap the mic button or explicitly start the Wake Word Foreground Service. An ongoing notification is always shown while microphone service monitoring is active.</string>
+
+    <!-- Episode 5 Accessibility, Security Lock & Services -->
+    <string name="accessibility_service_label">JARVIS Smart Automation Bridge</string>
+    <string name="accessibility_service_description">Optional user-approved system action bridge for JARVIS (Home, Back, Recents, Notifications, Quick Settings). Does not read or collect window contents.</string>
+    <string name="lock_title">JARVIS SECURITY LOCK</string>
+    <string name="lock_subtitle">Enter your security PIN or verify with biometrics to unlock JARVIS.</string>
+    <string name="lock_biometric_cta">Unlock with Biometrics</string>
+    <string name="lock_credential_cta">Use Device Screen Lock</string>
+    <string name="wake_word_notification_title">JARVIS Wake Word Service Active</string>
+    <string name="wake_word_notification_text">Foreground microphone monitor listening for "%1$s"</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_stop_response">Stop AI response</string>
+    <string name="cd_open_voice">Open voice assistant</string>
+    <string name="cd_open_settings">Open settings dashboard</string>
+    <string name="cd_open_history">Open conversations</string>
+    <string name="cd_new_chat">New conversation</string>
+    <string name="cd_clear_chat">Clear conversation</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_toggle_key_visibility">Toggle API key visibility</string>
+    <string name="cd_reactor_core">JARVIS animated arc reactor</string>
+    <string name="cd_voice_reactor">JARVIS animated voice audio reactor</string>
+    <string name="cd_mic_toggle">Toggle microphone listening</string>
+    <string name="cd_mute_toggle">Toggle voice output mute</string>
+    <string name="cd_stop_voice">Stop voice listening, generation, and speech</string>
+    <string name="cd_open_chat">Open chat</string>
+    <string name="cd_open_dashboard">Open command dashboard</string>
+    <string name="cd_open_tasks">Open tasks and reminders</string>
+    <string name="cd_open_tools">Open web search and documents</string>
+    <string name="cd_open_automation">Open automation and services hub</string>
+    <string name="cd_edit_message">Edit message</string>
+    <string name="cd_summarize_chat">Summarize conversation</string>
+
+    <!-- Settings Dashboard & Shared -->
+    <string name="settings_title">CORE CONFIGURATION</string>
+    <string name="settings_dashboard_subtitle">EPISODE 5 · AUTONOMOUS AI, SECURITY &amp; AUTOMATION</string>
+    <string name="coming_soon_badge">FUTURE EXTENSION</string>
+    <string name="settings_key_section_title">GEMINI API KEY</string>
+    <string name="settings_key_status_active">KEYSTORED · ENCRYPTED</string>
+    <string name="settings_key_status_missing">NOT CONFIGURED</string>
+    <string name="settings_key_label">Gemini API Key</string>
+    <string name="settings_key_placeholder">Paste your Gemini API key (AIza…)</string>
+    <string name="settings_save_key">Save API Key</string>
+    <string name="settings_update_key">Update API Key</string>
+    <string name="settings_delete_key">Delete Key</string>
+    <string name="settings_delete_dialog_title">Delete Stored API Key?</string>
+    <string name="settings_delete_dialog_message">This removes the encrypted Gemini API key from this device. You will need to re-enter a key to chat.</string>
+    <string name="settings_key_empty_error">API key cannot be empty.</string>
+    <string name="settings_key_saved_msg">API key encrypted and saved securely.</string>
+    <string name="settings_key_updated_msg">API key encrypted and updated.</string>
+    <string name="settings_key_deleted_msg">Stored API key deleted.</string>
+    <string name="settings_get_key_title">How to get a Gemini API key</string>
+    <string name="settings_get_key_steps">1. Open Google AI Studio (aistudio.google.com/apikey).\n2. Sign in and tap Create API key.\n3. Copy the key and paste it above.</string>
+    <string name="settings_open_ai_studio">Open Google AI Studio</string>
+    <string name="settings_security_title">Device Security &amp; Architecture Note</string>
+    <string name="settings_security_body">Your keys are encrypted locally using Android Keystore (AES-256-GCM) and stored in private DataStore preferences, never logged or hardcoded. Note: Any API key stored on a client device cannot be 100% protected against extraction on rooted or compromised devices. The networking layer uses a modular LlmGateway interface so a secure backend proxy can replace client-side keys in a future episode.</string>
+    <string name="settings_model_info">Active Model: %1$s · Endpoint: HTTPS</string>
+</resources>

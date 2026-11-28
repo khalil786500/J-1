@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JARVIS AI Assistant</string>
+    <string name="episode_badge">एपिसोड 5 · v5.0</string>
+    <string name="status_ready">ऑनलाइन</string>
+    <string name="status_no_key">कुंजी आवश्यक</string>
+    <string name="status_thinking">प्रोसेसिंग</string>
+    <string name="status_error">लिंक त्रुटि</string>
+    <string name="status_disabled">स्टैंडबाय</string>
+    <string name="chat_empty_title">आर्क कोर तैयार</string>
+    <string name="chat_empty_subtitle">न्यूरल टेक्स्ट, वॉइस, सुरक्षा और ऑटोमेशन लिंक तैयार है। JARVIS से बात शुरू करने के लिए नीचे लिखें या माइक का उपयोग करें।</string>
+    <string name="chat_empty_no_key_subtitle">चैट शुरू करने के लिए सेटिंग्स में अपनी Gemini API कुंजी जोड़ें।</string>
+    <string name="chat_configure_key_cta">API कुंजी जोड़ें</string>
+    <string name="chat_input_placeholder">कमांड लिखें या JARVIS से पूछें…</string>
+    <string name="chat_thinking_label">JARVIS उत्तर तैयार कर रहा है…</string>
+    <string name="chat_user_label">आप</string>
+    <string name="chat_retry">पुनः प्रयास</string>
+    <string name="chat_regenerate">फिर से बनाएँ</string>
+    <string name="chat_stop">रोकें</string>
+    <string name="chat_copy">कॉपी</string>
+    <string name="chat_speak">सुनें</string>
+    <string name="voice_title">वॉइस लिंक</string>
+    <string name="voice_state_idle">तैयार · माइक दबाएँ</string>
+    <string name="voice_state_listening">सुन रहा है</string>
+    <string name="voice_state_processing">आवाज़ प्रोसेसिंग</string>
+    <string name="voice_state_thinking">उत्तर बन रहा है</string>
+    <string name="voice_state_speaking">बोल रहा है</string>
+    <string name="voice_state_error">वॉइस त्रुटि</string>
+    <string name="voice_return_to_chat">टेक्स्ट चैट</string>
+    <string name="action_clear">साफ़ करें</string>
+    <string name="action_cancel">रद्द करें</string>
+    <string name="action_save">सहेजें</string>
+    <string name="action_delete">हटाएँ</string>
+    <string name="settings_title">कोर सेटिंग्स</string>
+    <string name="accessibility_service_label">JARVIS स्मार्ट ऑटोमेशन ब्रिज</string>
+    <string name="accessibility_service_description">उपयोगकर्ता की अनुमति से सिस्टम क्रियाओं के लिए वैकल्पिक एक्सेसिबिलिटी ब्रिज।</string>
+    <string name="lock_title">JARVIS सुरक्षा लॉक</string>
+    <string name="lock_subtitle">JARVIS अनलॉक करने के लिए पिन दर्ज करें या बायोमेट्रिक्स का उपयोग करें।</string>
+    <string name="lock_biometric_cta">बायोमेट्रिक्स से अनलॉक करें</string>
+    <string name="lock_credential_cta">डिवाइस स्क्रीन लॉक का उपयोग करें</string>
+</resources>

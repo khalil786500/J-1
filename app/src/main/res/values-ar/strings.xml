@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JARVIS AI Assistant</string>
+    <string name="episode_badge">الحلقة 5 · الإصدار 5.0</string>
+    <string name="status_ready">متصل</string>
+    <string name="status_no_key">المفتاح مطلوب</string>
+    <string name="status_thinking">جارٍ المعالجة</string>
+    <string name="status_error">خطأ في الاتصال</string>
+    <string name="status_disabled">متوقف</string>
+    <string name="chat_empty_title">النواة في وضع الاستعداد</string>
+    <string name="chat_empty_subtitle">الرابط النصي والصوتي والأمن والأتمتة جاهز. تحدث أو اكتب سؤالك أدناه لبدء الجلسة مع JARVIS.</string>
+    <string name="chat_empty_no_key_subtitle">أضف مفتاح Gemini API في الإعدادات لتفعيل المحادثة.</string>
+    <string name="chat_configure_key_cta">إعداد مفتاح API</string>
+    <string name="chat_input_placeholder">اكتب أمراً أو اسأل JARVIS…</string>
+    <string name="chat_thinking_label">يقوم JARVIS بصياغة الرد…</string>
+    <string name="chat_user_label">أنت</string>
+    <string name="chat_retry">إعادة المحاولة</string>
+    <string name="chat_regenerate">إعادة التوليد</string>
+    <string name="chat_stop">إيقاف</string>
+    <string name="chat_copy">نسخ</string>
+    <string name="chat_speak">قراءة صوتية</string>
+    <string name="voice_title">الرابط الصوتي</string>
+    <string name="voice_state_idle">جاهز · اضغط الميكروفون</string>
+    <string name="voice_state_listening">جارٍ الاستماع</string>
+    <string name="voice_state_processing">معالجة الكلام</string>
+    <string name="voice_state_thinking">جاري التفكير</string>
+    <string name="voice_state_speaking">يتحدث</string>
+    <string name="voice_state_error">خطأ صوتي</string>
+    <string name="voice_return_to_chat">الدردشة النصية</string>
+    <string name="action_clear">مسح</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_delete">حذف</string>
+    <string name="settings_title">إعدادات النظام</string>
+    <string name="accessibility_service_label">جسر الأتمتة الذكية JARVIS</string>
+    <string name="accessibility_service_description">خدمة اختيارية لتنفيذ إجراءات النظام بموافقة المستخدم.</string>
+    <string name="lock_title">قفل الأمان JARVIS</string>
+    <string name="lock_subtitle">أدخل رمز PIN أو استخدم البصمة لفتح JARVIS.</string>
+    <string name="lock_biometric_cta">فتح بالبصمة</string>
+    <string name="lock_credential_cta">استخدام قفل الجهاز</string>
+</resources>

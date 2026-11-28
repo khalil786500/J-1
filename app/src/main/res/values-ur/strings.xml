@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JARVIS AI Assistant</string>
+    <string name="episode_badge">قسط 5 · ورژن 5.0</string>
+    <string name="status_ready">آن لائن</string>
+    <string name="status_no_key">API کلید درکار ہے</string>
+    <string name="status_thinking">جاری ہے</string>
+    <string name="status_error">کنکشن خرابی</string>
+    <string name="status_disabled">بند ہے</string>
+    <string name="chat_empty_title">آرک کور اسٹینڈ بائی</string>
+    <string name="chat_empty_subtitle">نیورل ٹیکسٹ، وائس، سیکیورٹی اور آٹومیشن لنک تیار ہے۔ JARVIS سے بات شروع کرنے کے لیے نیچے پیغام لکھیں یا مائیک استعمال کریں۔</string>
+    <string name="chat_empty_no_key_subtitle">چیٹ فعال کرنے کے لیے سیٹنگز میں اپنی Gemini API کلید درج کریں۔</string>
+    <string name="chat_configure_key_cta">API کلید سیٹ کریں</string>
+    <string name="chat_input_placeholder">کمانڈ لکھیں یا JARVIS سے پوچھیں…</string>
+    <string name="chat_thinking_label">JARVIS جواب تیار کر رہا ہے…</string>
+    <string name="chat_user_label">آپ</string>
+    <string name="chat_retry">دوبارہ کوشش</string>
+    <string name="chat_regenerate">دوبارہ بنائیں</string>
+    <string name="chat_stop">روکیں</string>
+    <string name="chat_copy">کاپی</string>
+    <string name="chat_speak">آواز میں سنیں</string>
+    <string name="voice_title">وائس لنک</string>
+    <string name="voice_state_idle">تیار · مائیک دبائیں</string>
+    <string name="voice_state_listening">سن رہا ہے</string>
+    <string name="voice_state_processing">آواز پروسیسنگ</string>
+    <string name="voice_state_thinking">جواب تیار ہو رہا ہے</string>
+    <string name="voice_state_speaking">بول رہا ہے</string>
+    <string name="voice_state_error">وائس خرابی</string>
+    <string name="voice_return_to_chat">ٹیکسٹ چیٹ</string>
+    <string name="action_clear">صاف کریں</string>
+    <string name="action_cancel">منسوخ</string>
+    <string name="action_save">محفوظ کریں</string>
+    <string name="action_delete">حذف کریں</string>
+    <string name="settings_title">کور کنفیگریشن</string>
+    <string name="settings_dashboard_subtitle">قسط 5 · خودکار AI، سیکیورٹی اور آٹومیشن</string>
+    <string name="accessibility_service_label">JARVIS اسمارٹ آٹومیشن برج</string>
+    <string name="accessibility_service_description">صارف کی اجازت سے سسٹم ایکشنز کے لیے اختیاری سروس۔ اسکرین کا مواد جمع نہیں کرتی۔</string>
+    <string name="lock_title">JARVIS سیکیورٹی لاک</string>
+    <string name="lock_subtitle">JARVIS کھولنے کے لیے اپنا پن درج کریں یا بائیو میٹرکس استعمال کریں۔</string>
+    <string name="lock_biometric_cta">بائیو میٹرکس سے کھولیں</string>
+    <string name="lock_credential_cta">فون اسکرین لاک استعمال کریں</string>
+    <string name="cd_open_automation">آٹومیشن اور سروسز کھولیں</string>
+</resources>
